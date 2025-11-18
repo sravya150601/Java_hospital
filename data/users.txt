@@ -1,0 +1,2 @@
+admin,admin123,Admin
+receptionist,recep123,Receptionist

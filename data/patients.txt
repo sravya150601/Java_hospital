@@ -1,0 +1,6 @@
+P001,John Smith,555-1001,45,Hypertension; Diabetes,Male
+P002,Mary Johnson,555-1002,32,None,Female
+P003,Robert Davis,555-1003,28,Asthma,Male
+P004,Patricia Wilson,555-1004,55,Arthritis,Female
+P005,David Martinez,555-1005,41,None,Male
+

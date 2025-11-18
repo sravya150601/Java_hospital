@@ -1,0 +1,4 @@
+P001|John Smith|D001|Dr. Sarah Johnson|2025-11-20|09:00|Chest pain|Regular checkup
+P002|Mary Johnson|D002|Dr. Michael Chen|2025-11-20|10:30|Fever|Child vaccination
+P003|Robert Davis|D004|Dr. James Brown|2025-11-21|14:00|Headache|Follow-up consultation
+
